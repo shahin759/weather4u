@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Weather4U</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="Weather4U Logo Design.png" type="image/png"/>
+  <script src="js/basic.js" defer></script>
+</head>
+<body>
+
+
+  <header>
+    <nav class="navbar">
+      <a href="home.html" class="logo">
+        <img src="Weather4U Logo Design.png" alt="Weather4U Logo" width="60" height="60">
+      </a>
+      <a href="home.html"><button type="button">Home</button></a>
+      <a href="contactus.html" aria-current="page"><button type="button">Contact Us</button></a>
+    </nav>
+  </header>
+
+
+  <main>
+    <h1>Have an enquiry? Use the form below to contact us!</h1>
+
+<form id="enquiryForm" class="enquiry-form" action="/send-email" method="post">
+
+
+    
+        <h2>Enquiry Form</h2>
+
+        <label for="name">First Name:</label>
+        <input type="text" id="name" name="name" placeholder="First Name" pattern="[A-Za-z]{2,}" required>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+        
+        <label for="reason">Tell us what you're enquiring about:</label>
+        <textarea id="reason" name="reason" rows="4" placeholder="Type your message here..." required></textarea>
+        
+        <button type="submit" class="submit-btn">Submit</button>
+    
+    </form>
+  </main>
+<script>
+const form = document.getElementById('enquiryForm');
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault(); // Prevent default form submission
+
+  const formData = new FormData(form);
+  const data = Object.fromEntries(formData.entries());
+
+  try {
+    const response = await fetch('/send-email', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(data)
+    });
+
+    if (response.ok) {
+      alert("Thank you! Your enquiry has been sent."); 
+      form.reset(); 
+    } else {
+      alert("Oops! Something went wrong. Please try again later."); 
+    }
+  } catch (err) {
+    console.error(err);
+    alert("Oops! Something went wrong. Please try again later."); 
+  }
+});
+</script>
+
+</body>
+</html>

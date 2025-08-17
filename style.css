@@ -1,0 +1,158 @@
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #cce7ff, #e0f7ff); /* sky blue */
+    min-height: 100vh;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+
+  .navbar {
+    background-color: #004c99; 
+    padding: 20px 40px;
+    border-radius: 12px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .navbar a button {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+  }
+  
+  
+
+  .navbar a button:hover {
+    background-color: #0059b3;
+  }
+
+  .cityName {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .cityName input {
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 200px;
+  }
+  
+  .cityName button {
+    background-color: #fff; 
+    color: #004c99;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+  }
+  
+  .cityName button:hover {
+    background-color: #e0f7ff;
+  }
+  
+
+  #weatherResult {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    color: #003366;
+    font-size: 18px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+
+  #weatherResult img {
+    margin-top: 15px;
+    width: 65px;
+    height: 65px;
+  }
+  
+  .enquiry-form {
+    background-color: #fff; 
+    padding: 20px 40px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+  }
+  
+  .enquiry-form input[type="text"],
+  .enquiry-form input[type="email"],
+  .enquiry-form input[type="date"],
+  .enquiry-form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+  
+  .enquiry-form label {
+    font-weight: bold;
+  }
+  
+  .enquiry-form input[type="submit"] {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .enquiry-form input[type="submit"]:hover {
+    background-color: #005599;
+  }
+
+.submit-btn {
+  background-color: #003366; /* same as navbar button */
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px; /* match form style */
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #005599; /* hover matches form input hover */
+  transform: translateY(-2px); /* subtle lift effect */
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
